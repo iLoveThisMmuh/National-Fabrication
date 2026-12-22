@@ -1,5 +1,5 @@
 /* =====================================================
-   ALUMINIUM FABRICATION BILLING
+   Steel FABRICATION BILLING
    ===================================================== */
 
 
@@ -97,7 +97,7 @@ function addItem(canRemove = true) {
             <input
                 type="text"
                 class="description"
-                placeholder="Example: Sliding Window"
+                placeholder="Example: Steel Grill"
                 oninput="calculateTotals()">
         </td>
 
